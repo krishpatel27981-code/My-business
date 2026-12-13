@@ -1,0 +1,6 @@
+{
+  "name": "Shree Kesar Mithai",
+  "description": "Artisanal Indian sweets and traditional farsan catalog with ingredients, shelf-life guide, and custom box inquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
